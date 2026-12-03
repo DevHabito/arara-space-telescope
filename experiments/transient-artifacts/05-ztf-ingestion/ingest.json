@@ -1,0 +1,119 @@
+{
+  "first": {
+    "sha256": "f5ead7e022dc2911563ee130f425ef26c7b83af0b8bb5632483ebceed1fa1b5d",
+    "shape_yx": [
+      50,
+      50
+    ],
+    "finite": 2500,
+    "axes": [
+      "RA---TPV",
+      "DEC--TPV"
+    ],
+    "header": {
+      "FIELDID": 535,
+      "CCDID": 11,
+      "QID": 3,
+      "FILTER": "ZTF_r",
+      "INFOBITS": 0,
+      "OBSMJD": 58219.4678588,
+      "OBSJD": 2458219.9678588,
+      "NFRAMES": 8
+    }
+  },
+  "second": {
+    "sha256": "0132f9facd95f0572bda0f2f8211d016cbc284d13a126a51927cf1c5f0434443",
+    "shape_yx": [
+      50,
+      51
+    ],
+    "finite": 2550,
+    "axes": [
+      "RA---TPV",
+      "DEC--TPV"
+    ],
+    "header": {
+      "FIELDID": 535,
+      "CCDID": 11,
+      "QID": 3,
+      "FILTER": "ZTF_r",
+      "INFOBITS": 0,
+      "OBSMJD": 58222.4745486,
+      "OBSJD": 2458222.9745486,
+      "NFRAMES": 8
+    }
+  },
+  "first_mask": {
+    "sha256": "de8f8606bdc01e9fd9ae6828b3171c62e5c824340b95eb4ca1b9ec7bf2433dab",
+    "shape_yx": [
+      50,
+      50
+    ],
+    "finite": 2500,
+    "axes": [
+      "RA---TPV",
+      "DEC--TPV"
+    ],
+    "header": {
+      "FIELDID": 535,
+      "FILTER": "ZTF_r",
+      "OBSMJD": 58219.4678588,
+      "OBSJD": 2458219.9678588,
+      "NFRAMES": 8
+    }
+  },
+  "second_mask": {
+    "sha256": "cb9165f7edc8bf86c2605f0ff0f9fac3cd4bb2332d1d6a90fcefe21aed24082b",
+    "shape_yx": [
+      50,
+      51
+    ],
+    "finite": 2550,
+    "axes": [
+      "RA---TPV",
+      "DEC--TPV"
+    ],
+    "header": {
+      "FIELDID": 535,
+      "FILTER": "ZTF_r",
+      "OBSMJD": 58222.4745486,
+      "OBSJD": 2458222.9745486,
+      "NFRAMES": 8
+    }
+  },
+  "reference_geometry_only": {
+    "sha256": "d885f6545a40ef5bde7932674e6d7139f02ee87570dc9ab072f24497cf05e517",
+    "shape_yx": [
+      51,
+      51
+    ],
+    "finite": 2601,
+    "axes": [
+      "RA---TAN",
+      "DEC--TAN"
+    ],
+    "header": {
+      "INFOBITS": 0,
+      "NFRAMES": 15
+    }
+  },
+  "first_to_second": {
+    "mapped_centers_inside": 2453,
+    "source_pixels": 2500,
+    "median_shift_px": 0.5996898747874608
+  },
+  "second_to_first": {
+    "mapped_centers_inside": 2398,
+    "source_pixels": 2550,
+    "median_shift_px": 0.5994912188457406
+  },
+  "first_to_reference": {
+    "mapped_centers_inside": 2500,
+    "source_pixels": 2500,
+    "median_shift_px": 25.165222017691555
+  },
+  "masked_pixels": [
+    1,
+    5
+  ]
+}
