@@ -1,0 +1,9 @@
+ℹ [6/8] Built AraraFormal.TranslientInvariants (996ms)
+info: formal/AraraFormal/TranslientInvariants.lean:92:0: 'AraraFormal.Translient.shared_convolved_sky_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal/AraraFormal/TranslientInvariants.lean:93:0: 'AraraFormal.Translient.equal_psf_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal/AraraFormal/TranslientInvariants.lean:94:0: 'AraraFormal.Translient.upstream_numerator_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal/AraraFormal/TranslientInvariants.lean:95:0: 'AraraFormal.Translient.upstream_denominator_swap' depends on axioms: [propext]
+info: formal/AraraFormal/TranslientInvariants.lean:96:0: 'AraraFormal.Translient.projected_motion_power_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: formal/AraraFormal/TranslientInvariants.lean:97:0: 'AraraFormal.Translient.mixed_case_keeps_both_flags' depends on axioms: [propext]
+✔ [7/8] Built AraraFormal (604ms)
+Build completed successfully (8 jobs).

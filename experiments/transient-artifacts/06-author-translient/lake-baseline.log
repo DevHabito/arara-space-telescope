@@ -1,0 +1,8 @@
+info: arara_formal: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/7] Built AraraFormal.Protocol (253ms)
+✔ [3/7] Built AraraFormal.OracleBoundary (204ms)
+✔ [4/7] Built AraraFormal.ObservationOnly (205ms)
+✔ [5/7] Built AraraFormal.ProjectionWitness (221ms)
+✔ [6/7] Built AraraFormal (195ms)
+Build completed successfully (7 jobs).

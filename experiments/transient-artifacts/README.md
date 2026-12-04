@@ -7,6 +7,7 @@ This is the synthetic follow-up to Q3 in [the research questions](../../docs/RES
 3. [Horizontal covariance](03-horizontal-noise/README.md): a one-direction correction helped when the simulated correlation was horizontal but missed diagonal noise.
 4. [Two-dimensional covariance](04-2d-noise/README.md): compare threshold transfer and independently noise-matched thresholds, with paired held-out controls.
 5. [Public ZTF ingestion](05-ztf-ingestion/README.md): verified separate science epochs, their pixel masks and sky-coordinate overlap. No detector results yet.
+6. [Author Translient comparison](06-author-translient/README.md): paired synthetic results, exact regression of stages 01–04, Lean checks, and the observational download failure.
 
 The comparator uses a simplified equal-PSF statistic or a local parametric fit, depending on the stage. The only claim here concerns the configured synthetic cases. No end-to-end survey detection, observational validation, or external endorsement is claimed. The independent stages use different operating points; rates should be compared within a stage.
 

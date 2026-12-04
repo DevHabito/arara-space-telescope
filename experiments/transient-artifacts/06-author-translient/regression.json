@@ -1,0 +1,30 @@
+[
+  {
+    "stage": "01-equal-psf-pilot",
+    "byte_identical": true,
+    "json_equal": true,
+    "expected_sha256": "bdb79927096f39b398719d12ea2d0deedc64013039819f368f5531e31975e3c9",
+    "actual_sha256": "bdb79927096f39b398719d12ea2d0deedc64013039819f368f5531e31975e3c9"
+  },
+  {
+    "stage": "02-separate-flux-motion",
+    "byte_identical": true,
+    "json_equal": true,
+    "expected_sha256": "89800fe75d72e5c5c747ffab91d2100926953cf2b04cbb7b4477fb21ebeab842",
+    "actual_sha256": "89800fe75d72e5c5c747ffab91d2100926953cf2b04cbb7b4477fb21ebeab842"
+  },
+  {
+    "stage": "03-horizontal-noise",
+    "byte_identical": true,
+    "json_equal": true,
+    "expected_sha256": "0fc0571246618d4e1b9db518aa5b92e653bb334ae3cc22a4122a4b4ba9e7d659",
+    "actual_sha256": "0fc0571246618d4e1b9db518aa5b92e653bb334ae3cc22a4122a4b4ba9e7d659"
+  },
+  {
+    "stage": "04-2d-noise",
+    "byte_identical": true,
+    "json_equal": true,
+    "expected_sha256": "d76b0cd5504ba862c437855db42685f4f8c09da18602c197f7bb2341945713dc",
+    "actual_sha256": "d76b0cd5504ba862c437855db42685f4f8c09da18602c197f7bb2341945713dc"
+  }
+]

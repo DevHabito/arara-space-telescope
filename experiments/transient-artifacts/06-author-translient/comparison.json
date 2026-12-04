@@ -1,0 +1,204 @@
+{
+  "numpy": "2.3.5",
+  "arara": "c65f0dddc63511719926ef50b15fab2b3a9aa5b4",
+  "upstream": "3b7d1aaf5bdf732f36f23b97937b6fb6e186654b",
+  "controls_passed": 5,
+  "columns": [
+    "arara_matched_filter_flux",
+    "arara_fit_flux",
+    "arara_fit_motion",
+    "author_translient_z_motion"
+  ],
+  "thresholds": [
+    26.164057770423792,
+    2.717997337322036,
+    2.9635879596623753,
+    3.9514701672453247
+  ],
+  "calibration": {
+    "null": {
+      "n": 2400,
+      "counts": [
+        0,
+        11,
+        24,
+        0
+      ],
+      "paired_motion_delta_95pct": [
+        -0.014166666666666666,
+        -0.00625
+      ],
+      "both_arara_flux_and_fit_motion": 0,
+      "both_arara_flux_and_translient": 0
+    },
+    "flux": {
+      "n": 2400,
+      "counts": [
+        0,
+        2338,
+        18,
+        24
+      ],
+      "paired_motion_delta_95pct": [
+        -0.0025,
+        0.007916666666666667
+      ],
+      "both_arara_flux_and_fit_motion": 18,
+      "both_arara_flux_and_translient": 24
+    },
+    "shift": {
+      "n": 2400,
+      "counts": [
+        24,
+        24,
+        1912,
+        1523
+      ],
+      "paired_motion_delta_95pct": [
+        -0.17666666666666667,
+        -0.1475
+      ],
+      "both_arara_flux_and_fit_motion": 20,
+      "both_arara_flux_and_translient": 15
+    },
+    "mixed": {
+      "n": 2400,
+      "counts": [
+        69,
+        2339,
+        1928,
+        1544
+      ],
+      "paired_motion_delta_95pct": [
+        -0.175,
+        -0.14458333333333334
+      ],
+      "both_arara_flux_and_fit_motion": 1878,
+      "both_arara_flux_and_translient": 1505
+    }
+  },
+  "white_holdout": {
+    "null": {
+      "n": 2400,
+      "counts": [
+        0,
+        18,
+        28,
+        1
+      ],
+      "paired_motion_delta_95pct": [
+        -0.015833333333333335,
+        -0.007083333333333333
+      ],
+      "both_arara_flux_and_fit_motion": 0,
+      "both_arara_flux_and_translient": 0
+    },
+    "flux": {
+      "n": 2400,
+      "counts": [
+        0,
+        2325,
+        39,
+        26
+      ],
+      "paired_motion_delta_95pct": [
+        -0.011666666666666667,
+        0.0004166666666666667
+      ],
+      "both_arara_flux_and_fit_motion": 38,
+      "both_arara_flux_and_translient": 26
+    },
+    "shift": {
+      "n": 2400,
+      "counts": [
+        34,
+        16,
+        1954,
+        1548
+      ],
+      "paired_motion_delta_95pct": [
+        -0.18375,
+        -0.15416666666666667
+      ],
+      "both_arara_flux_and_fit_motion": 13,
+      "both_arara_flux_and_translient": 9
+    },
+    "mixed": {
+      "n": 2400,
+      "counts": [
+        67,
+        2322,
+        1902,
+        1514
+      ],
+      "paired_motion_delta_95pct": [
+        -0.17708333333333334,
+        -0.14666666666666667
+      ],
+      "both_arara_flux_and_fit_motion": 1840,
+      "both_arara_flux_and_translient": 1474
+    }
+  },
+  "correlated_holdout": {
+    "null": {
+      "n": 2400,
+      "counts": [
+        0,
+        65,
+        103,
+        16
+      ],
+      "paired_motion_delta_95pct": [
+        -0.044583333333333336,
+        -0.028333333333333332
+      ],
+      "both_arara_flux_and_fit_motion": 2,
+      "both_arara_flux_and_translient": 0
+    },
+    "flux": {
+      "n": 2400,
+      "counts": [
+        0,
+        2309,
+        119,
+        80
+      ],
+      "paired_motion_delta_95pct": [
+        -0.025833333333333333,
+        -0.006666666666666667
+      ],
+      "both_arara_flux_and_fit_motion": 114,
+      "both_arara_flux_and_translient": 79
+    },
+    "shift": {
+      "n": 2400,
+      "counts": [
+        15,
+        63,
+        1903,
+        1516
+      ],
+      "paired_motion_delta_95pct": [
+        -0.17625,
+        -0.14666666666666667
+      ],
+      "both_arara_flux_and_fit_motion": 48,
+      "both_arara_flux_and_translient": 41
+    },
+    "mixed": {
+      "n": 2400,
+      "counts": [
+        72,
+        2304,
+        1982,
+        1647
+      ],
+      "paired_motion_delta_95pct": [
+        -0.15458333333333332,
+        -0.12541666666666668
+      ],
+      "both_arara_flux_and_fit_motion": 1903,
+      "both_arara_flux_and_translient": 1584
+    }
+  }
+}

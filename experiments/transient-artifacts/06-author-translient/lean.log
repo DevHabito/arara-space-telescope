@@ -1,0 +1,7 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'AraraFormal.Translient.shared_convolved_sky_cancels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AraraFormal.Translient.equal_psf_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AraraFormal.Translient.upstream_numerator_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AraraFormal.Translient.upstream_denominator_swap' depends on axioms: [propext]
+'AraraFormal.Translient.projected_motion_power_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AraraFormal.Translient.mixed_case_keeps_both_flags' depends on axioms: [propext]
